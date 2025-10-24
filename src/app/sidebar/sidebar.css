@@ -1,0 +1,34 @@
+:host {
+  --sidebar-width: 280px;
+}
+.sidebar {
+  width: var(--sidebar-width);
+  background: linear-gradient(135deg, #361181, #3b82f6);
+  color: white;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease-in-out;
+}
+.sidebar.open { transform: translateX(0); }
+.sidebar-content {
+  flex-grow: 1;
+}
+.sidebar-header {
+  text-align: center;
+  padding-top: 2rem; /* Espacio desde la parte superior */
+  margin-bottom: 3rem; /* Espacio entre el logo y la navegación */
+}
+.logo { font-size: 2rem; font-weight: 900; }
+.nav-link { display: flex; align-items: center; padding: 0.75rem 1rem; border-radius: 8px; text-decoration: none; color: white; transition: background-color 0.2s; margin-bottom: 0.5rem; }
+.nav-link:hover, .nav-link.active { background-color: #0e7490; }
+.nav-link svg { margin-right: 0.75rem; width: 20px; height: 20px; }
+.logout {
+    margin-top: auto; /* Empuja el botón de cerrar sesión al final */
+}
